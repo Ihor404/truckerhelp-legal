@@ -1,0 +1,135 @@
+PRIVACY POLICY
+VPN TruckerHelp 24/7
+Last Updated: December 18, 2024
+
+================================================================================
+1. INTRODUCTION
+================================================================================
+
+Welcome to VPN TruckerHelp 24/7 ("we," "our," or "us"). We are committed to 
+protecting your privacy and ensuring the security of your personal information. 
+This Privacy Policy explains how we collect, use, and safeguard your data when 
+you use our VPN application.
+
+IMPORTANT: We operate a strict no-logs policy. We do not monitor, record, log, 
+store, or share any of your online activities, browsing history, or connection data.
+
+================================================================================
+2. INFORMATION WE COLLECT
+================================================================================
+
+2.1 INFORMATION WE DO NOT COLLECT
+---------------------------------
+We want to be clear about what we do NOT collect:
+• Browsing history or website visits
+• Traffic data or content of communications
+• DNS queries
+• IP addresses connected to VPN servers
+• Connection timestamps
+• Session duration
+• Bandwidth usage per user
+• Any data that could identify your online activities
+
+2.2 INFORMATION WE MAY COLLECT
+------------------------------
+To provide and improve our service, we may collect minimal information:
+• Account Information: Email address (if you create an account)
+• Payment Information: Transaction records for subscription management 
+  (processed by third-party payment providers)
+• App Performance Data: Crash reports and basic diagnostic information 
+  to improve app stability
+• Support Communications: Information you provide when contacting support
+
+================================================================================
+3. HOW WE USE YOUR INFORMATION
+================================================================================
+
+The limited information we collect is used solely for:
+• Providing and maintaining our VPN service
+• Processing payments and managing subscriptions
+• Improving app performance and user experience
+• Responding to customer support requests
+• Sending important service updates (with your consent)
+
+================================================================================
+4. VPN SERVICE & DATA PROTECTION
+================================================================================
+
+When you use our VPN service:
+• Your internet traffic is encrypted using industry-standard protocols
+• Your real IP address is masked and replaced with our server's IP
+• We do not inspect, log, or store your traffic
+• We use the Shadowsocks protocol for secure connections
+
+================================================================================
+5. DATA SHARING
+================================================================================
+
+We do not sell, trade, or share your personal information with third parties except:
+• Payment Processors: To process subscription payments
+• Legal Requirements: If required by law (however, since we don't log 
+  activity, we have no data to share)
+• Service Providers: Essential services that help us operate (under strict 
+  confidentiality agreements)
+
+================================================================================
+6. DATA SECURITY
+================================================================================
+
+We implement robust security measures to protect your information:
+• End-to-end encryption for all VPN connections
+• Secure server infrastructure
+• Regular security audits
+• Access controls and authentication
+
+================================================================================
+7. YOUR RIGHTS
+================================================================================
+
+You have the right to:
+• Access any personal data we hold about you
+• Request correction of inaccurate data
+• Request deletion of your data
+• Withdraw consent for data processing
+• Export your data in a portable format
+
+To exercise these rights, contact us at the email address below.
+
+================================================================================
+8. CHILDREN'S PRIVACY
+================================================================================
+
+Our service is not intended for users under 18 years of age. We do not knowingly 
+collect personal information from children. If you believe we have collected 
+information from a child, please contact us immediately.
+
+================================================================================
+9. CHANGES TO THIS POLICY
+================================================================================
+
+We may update this Privacy Policy from time to time. We will notify you of any 
+significant changes by posting the new policy on this page and updating the 
+"Last Updated" date. We encourage you to review this policy periodically.
+
+================================================================================
+10. JURISDICTION
+================================================================================
+
+This Privacy Policy is governed by the laws of the United States. By using our 
+service, you consent to the processing of your information as described in 
+this policy.
+
+================================================================================
+CONTACT US
+================================================================================
+
+If you have any questions about this Privacy Policy or our data practices, 
+please contact us:
+
+Email: privacy@truckerhelp247.com
+Instagram: @truckerhelp247
+Company: TruckerHelp 24/7
+
+================================================================================
+© 2024 TruckerHelp 24/7. All rights reserved.
+================================================================================
